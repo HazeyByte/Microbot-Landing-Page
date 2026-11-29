@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Microbot 2.6.68 release notes</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Microbot 2.6.68: Quest Helper skips items for quest steps you already finished when you resume a quest, and Hub fixes for Vorkath, Guardians of the Rift, Motherlode Mine, Herb runner, AI-Wintertodt and 8 more plugins, plus the new [irk] Account Starter.">
+    <link rel="canonical" href="https://microbot.cloud/releases/2.6.68.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Microbot">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Microbot 2.6.68 release notes">
+    <meta property="og:description" content="Microbot 2.6.68: Quest Helper skips items for quest steps you already finished when you resume a quest, and Hub fixes for Vorkath, Guardians of the Rift, Motherlode Mine, Herb runner, AI-Wintertodt and 8 more plugins, plus the new [irk] Account Starter.">
+    <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
+    <meta property="og:url" content="https://microbot.cloud/releases/2.6.68.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Microbot 2.6.68 release notes">
+    <meta name="twitter:description" content="Microbot 2.6.68: Quest Helper skips items for quest steps you already finished when you resume a quest, and Hub fixes for Vorkath, Guardians of the Rift, Motherlode Mine, Herb runner, AI-Wintertodt and 8 more plugins, plus the new [irk] Account Starter.">
+    <meta name="theme-color" content="#0e0e0e">
+    <link rel="stylesheet" href="../microbot/app.min.css" media="all">
+    <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
+    <link rel="stylesheet" href="../microbot/20446cf2d164adcc029377cb04d43d17_flags.css.be60c469fe9d673f833faaa74a81e375.css" media="all">
+    <link rel="stylesheet" href="../microbot/90eb5adf50a8c640f633d47fd7eb1778_core.css.730a336650d62c3b59570edc9065b630.css" media="all">
+    <link rel="stylesheet" href="../microbot/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.1d08c9ed37ed1cae43d3985a3b2316ad.css" media="all">
+    <link rel="stylesheet" href="../microbot/releases/releases.css">
+</head>
+<body style="background-color:black !important;" class="rn-page ipsApp ipsApp_front ipsClearfix ipsJS_has ipsApp_noTouch">
+<header class="c-header">
+    <!-- Event Start -->
+    <div class="c-events-block py-2">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div></div>
+            <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener"
+               class="c-events-block__right d-flex flex-row align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" class="me-2" viewBox="0 0 71 55"><title>logo
+                    discord</title>
+                    <g fill="none" class="nc-icon-wrapper">
+                        <g clip-path="url(#clip0)">
+                            <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                  fill="currentColor"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0">
+                                <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                            </clippath>
+                        </defs>
+                    </g>
+                </svg>
+                <p class="mb-0">Join us on Discord</p>
+            </a>
+        </div>
+    </div>
+    <div class="c-border-red mb-2"></div>
+    <!-- Event End -->      <!-- Navigation Start -->
+    <nav class="c-nav navbar navbar-expand-sm py-2" style="flex-wrap:nowrap;justify-content: flex-start">
+        <div class="container align-items-stretch">
+            <a class="navbar-brand me-0 me-lg-3 me-xl-5" href="../index.html">
+                <img src="../microbot/logo.png" class="c-nav__logo" loading="lazy" alt="logo">
+            </a>
+            <div class="p-3 p-xl-0" style="line-height: 2rem;width: 100%;" id="navbarMenu">
+                <ul class="navbar-nav me-auto text-center text-xl-left gap-3 gap-xl-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com/chsami/microbot" target="_blank">Github</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/zaGrfqFEWE" target="_blank">Discord</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://chatgpt.com/g/g-LM0fGeeXB-microbot-documentation"
+                           target="_blank">ChatGPT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../releases.html">Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../plugins.html">Plugins</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="elMobileNav"
+                class="ipsList_inline ipsResponsive_hideDesktop ipsResponsive_block my-auto d-flex gx-2"
+                data-controller="core.front.core.mobileNav" data-default="all">
+
+                <li class="navbar-toggler my-auto py-3 position-relative" data-ipsdrawer=""
+                    data-ipsdrawer-drawerelem="#elMobileDrawer">
+                    <a href="#">
+                        <i class="fa fa-navicon"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+</header>
+
+<main>
+    <section class="rn-hero">
+        <div class="container">
+            <div>
+            <div class="rn-eyebrow">Release notes</div>
+            <h1>Microbot 2.6.68</h1>
+            <p class="rn-tagline">Quest Helper picks quests back up where you left off, Vorkath walks the acid properly, and a new account starter on the Hub</p>
+            <div class="rn-meta">
+                <span><strong>November 29, 2026</strong></span>
+                <span>by Microbot Team</span>
+            </div>
+            <div class="rn-actions">
+                <a class="c-button c-button--primary" href="../index.html">Download Microbot</a>
+                <a class="c-button" href="../releases.html">All releases</a>
+            </div>
+            </div>
+            <div class="rn-hero-art"><img class="rn-sprite" src="../images/releases/2.6.68/quest.png" alt=""></div>
+        </div>
+    </section>
+
+    <div class="rn-shell">
+        <div class="rn-layout">
+        <aside class="rn-toc" aria-label="In this release">
+            <div class="rn-toc-title">In this release</div>
+            <ol>
+                <li><a href="#quest-helper">Quest Helper</a></li>
+                <li><a href="#client">Also in the client</a></li>
+                <li><a href="#new-plugin">New on the Hub</a></li>
+                <li><a href="#bossing">Hub: bossing and combat</a></li>
+                <li><a href="#skilling">Hub: skilling and minigames</a></li>
+                <li><a href="#update">How to update</a></li>
+            </ol>
+        </aside>
+        <article class="rn-article">
+            <details class="rn-toc-mobile">
+                <summary>In this release</summary>
+                <ol>
+                <li><a href="#quest-helper">Quest Helper</a></li>
+                <li><a href="#client">Also in the client</a></li>
+                <li><a href="#new-plugin">New on the Hub</a></li>
+                <li><a href="#bossing">Hub: bossing and combat</a></li>
+                <li><a href="#skilling">Hub: skilling and minigames</a></li>
+                <li><a href="#update">How to update</a></li>
+                </ol>
+            </details>
+<p class="rn-lede">2.6.68 is a small client release with a busy Hub. When you pick a quest back up after a restart, Quest Helper no longer sends you to the bank and the Grand Exchange for items that belonged to steps you already finished. On the Hub, 13 plugins got fixes: Vorkath walks the acid phase one step per tick instead of shuffling in the pools, Guardians of the Rift stops leaving the large mine for portals that aren't there, Motherlode Mine loads your inventory setup even when you carry a pickaxe, and Herb runner farms the Farming Guild allotments. [irk] Account Starter is new: it takes a fresh free-to-play account through the Adventure Paths and Mudfoot's Big Adventure.</p>
+<h2 id="quest-helper">Quest Helper picks quests back up where you left off</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.68/quest.png"/>Two bug reports sent from inside the client described the same thing: after a restart, Quest Helper went shopping for items the quest no longer needed, then gave up and stood idle.</p>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">2.6.67</div>
+<p>You stop halfway through Demon Slayer and start the client again the next day at "Return to Sir Prysin". Quest Helper still wants the Coin for Aris and 25 Bones for Traiborn, although both of those steps are done. It walks to the bank, takes out coins, heads to the Grand Exchange to buy bones, and when the coins run out it stops with "Bank withdrawal failed to supply enough coins". After that your character just stands there.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">2.6.68</div>
+<p>Quest Helper knows those items belonged to steps you already finished and goes straight on to the next one, Kill Delrith, with no bank or Grand Exchange trip.</p>
+</div>
+</div>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/quest.png"/></span><strong>Any quest you resume.</strong> When it worked out which items to fetch, Quest Helper never managed to read how far you were in the quest, so every quest item you weren't carrying counted as still needed. It now reads your progress properly, so this works for every quest you pick back up partway, not only Demon Slayer.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/bank.png"/></span><strong>Loading screens are retried.</strong> If your progress can't be read yet, for example right after you log in, Quest Helper tries again a moment later instead of skipping the check for the rest of the quest. On that very first pass it can still start walking to the bank, and it corrects itself on the next one.</li>
+</ul>
+<h2 id="client">Also in the client</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/agent-server.png"/></span><strong>Agent Server: nearby objects sorted by distance.</strong> If you let an AI agent drive Microbot through the Agent Server plugin, asking it to observe the area could fail with an error instead of listing the objects around you. That happened when objects moved or the area reloaded while the list was being sorted. Nearby objects now always come back nearest first, the same way nearby NPCs already did.</li>
+</ul>
+<h2 id="new-plugin">New on the Hub</h2>
+<div class="rn-plugin-list">
+<div class="rn-plugin">
+<div class="rn-plugin-name"><span class="rn-plugin-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/microbot-hub.png"/></span><span>[irk] Account Starter<span class="rn-plugin-version">1.0.2</span></span></div>
+<div class="rn-plugin-body"><p>By irkedMATT. It sets up a fresh free-to-play account for you. Start in Lumbridge next to Adventurer Jon and it works through the Combat and Gatherer Adventure Paths: it trains Attack, Strength and Defence to 5, 10 and 20, Ranged and Magic the same way, and Fishing, Woodcutting and Mining to 5, at free-to-play spots around Lumbridge. It picks up free tools from the Lumbridge tutors, claims each finished task's reward from Jon, uses the Lamp of the Gatherer and collects the Combat path voucher rewards from the Varrock NPCs. Once melee is done it does Mudfoot's Big Adventure, which gives a bow, arrows, a staff, runes, 500 coins and four combat lamps for Ranged and Magic.</p>
+<p>Paths sets the scope: Everything, gathering only, combat only, or Choose skills with a target per skill. On a main account, Quest only skips the Adventure Paths, takes a staff and runes from your bank, does Mudfoot's Big Adventure with magic and stops, on members worlds too. It remembers where each account got to, waits for a fight or a conversation to end before a break starts, and can log out when it's finished. The account needs Adventure Paths turned on (you told the Gielinor Guide you are new or returning) and can't be an ironman. It needs client 2.6.65 or newer.</p></div>
+</div>
+</div>
+<h2 id="bossing">Hub: bossing and combat</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/ranged.png"/></span><strong>Vorkath 1.3.16:</strong> during the acid phase the woox walk didn't really walk. The script sent two or three walk or Attack clicks every game tick, so your character shuffled back and forth on the same two tiles, stood in the acid pools while the fireballs landed, and died. It now acts once per game tick: it walks to the far end of the strip of clear tiles you are on, clicks Attack when it gets there, and walks back to the other end, without stepping on acid along the way. Eating at 60% Hitpoints now happens on every acid tick, not only while walking. If there is only one clear tile with no clear neighbour, it still steps between two tiles as before.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/agility.png"/></span><strong>Auto Gauntlet (CG Prep) 1.8.6:</strong> partway through the Corrupted Hunllef fight, run was switched off and never switched back on, so you dodged at walking speed, took hits you could have avoided and died. One kind of dodge click clicked the run orb as well. That click now leaves run on, and if run is off for any reason, the plugin turns it back on within about 2 seconds while your energy is above the run threshold (10% by default). The fight log shows "run on (energy N%)" when it does. If you switch run off yourself during the fight, it gets switched back on.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/combat.png"/></span><strong>SandCrabs 1.5.10:</strong> at the Hosidius beach west spot, the aggro reset walked north, stopped about 2 tiles short of a reset tile it can't reach from there, and stood still for minutes without going back to the crabs. Once you are more than 30 tiles from the spot, the reset now counts as done and the script walks back. Restarting the plugin away from the spot no longer sends you another 40 tiles north: it walks to the nearest spot and starts from there.</li>
+</ul>
+<h2 id="skilling">Hub: skilling and minigames</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/runecraft.png"/></span><strong>GuardiansOfTheRift 1.5.17:</strong> in the large mine the bot kept stepping out and back in without ever mining guardian remains, and after a round ended it walked back to where the last huge mine portal had been. Any hint arrow was taken as a portal. Now it only leaves for the portal while a round is running and the portal is really standing at the arrow, so you keep mining remains until one appears. If the arrow is cleared while a portal is up, the bot misses that portal and keeps mining.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/mining-site.png"/></span><strong>Auto Mining 1.0.22:</strong> with Progressive mode on and Ore set to Tin, a player standing in the Varrock South East mine was walked all the way to Al Kharid. Varrock South East is now a tin and copper mine for the script, and Rimmington is listed for tin, copper, clay, iron and gold, so a low-level miner starting there no longer walks about 200 tiles to Varrock South West. The two Lumbridge Swamp mines were also swapped: tin and copper sent you to the west mine, which has coal, mithril and adamantite. Tin and copper now use the east mine, and mithril, adamantite and coal the west one.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/mining.png"/></span><strong>MotherlodeMine 1.9.16:</strong> if you were already wearing or carrying a pickaxe, Enable Inventory Setup did nothing and the script went straight to the ladder. The setup is now checked when you start and after each sack run, and loaded at the bank when your gear or inventory don't match. If the bank isn't open, it walks to the Motherlode Mine bank chest first. It stops with a clear message when no setup is selected or the setup leaves you without a pickaxe you can use, and a failed load names the item, for example "Stamina potion(4) is missing from your bank". Items from your setup's inventory, like those stamina potions, are no longer deposited with the pay-dirt.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/smithing.png"/></span><strong>[irk] Anvil Smither 1.0.2:</strong> started beside another bank, such as the Grand Exchange, it first walked to the bank at your chosen location. It now uses a bank within 15 tiles of you. With no bars left and "Alch what was made" on, it takes the runes and the noted stack and alchs right where you stand. With bars in the bank, it takes the first load there and then walks to the anvil. At the Grand Exchange it uses the booths that open your bank, not the exchange. Bank chests aren't covered yet and still mean a walk.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/magic.png"/></span><strong>[irk] Anvil Smither 1.0.2, alching:</strong> during a long alch the cursor sat on the same pixel of the spell and only moved now and then. Now between a third and two thirds of casts nudge it a pixel or two, and a few settle it somewhere else on the spell, with the rates picked fresh each session.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/construction.png"/></span><strong>Construction 2 1.3.5:</strong> with a demon butler hired, the script never managed to call him for planks and stopped after a few seconds with "No demon butler answered Call Servant..." or "The demon butler did not bring planks after several attempts". It opened the Settings tab and waited for House Options, which only shows on the Controls tab, so whenever Settings opened on Display or Audio nothing happened. It now clicks Controls first, then House Options, then Call Servant. A butler who is away at the bank gets called back too.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/construction.png"/></span><strong>Mahogany Homes 0.0.24:</strong> with a Beginner contract already running, the script kept asking Marlo and then Amy for a new contract. Each time they said you are already on a Beginner contract and should go to Norman, and the script asked again until you stopped it. It now understands that reminder for Beginner and Novice contracts and heads to the job.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/farming-patch.png"/></span><strong>Herb runner 1.2.6:</strong> with Enable Farming Guild Patch and Allotments on, the run farmed the guild herb patch and teleported away without touching the two guild allotments, and the guild flower patch was skipped the same way. Both are farmed now, so a full run needs 6 more allotment seeds and 1 more flower seed. When seeds are short, the message shows the sum, for example "Not enough Sweetcorn seed in the bank: need 30 (3 per patch, 2 patches at each of 5 locations: ...)", and suggests banking more seeds, turning off a location or turning on Allow Partial Runs.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/firemaking.png"/></span><strong>AI-Wintertodt 2.2.8:</strong> with fletching on, the bot kept fletching roots at the end of a round until none were left, so what it carried never reached the brazier before the round ended. It now switches to burning when fewer than 15 seconds are left, or earlier when there isn't time to feed everything you hold: with 20 items, about 30 seconds left and about 1.6 seconds per feed, it starts burning straight away. Roots you still hold at that point are burned unfletched. "lets just burn them!" appears in the log once instead of on every loop.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/prayer.png"/></span><strong>Ensouled Heads 1.0.4:</strong> at the bank the script took out cannon parts (a stand, barrels and a furnace) instead of the blood, nature and soul runes for Expert Reanimation, walked to the Dark Altar without runes and did nothing while errors filled the log. It now withdraws the runes. If you are short of runes or Magic level for a head, it stops with "Missing runes or Magic level N to reanimate &lt;head&gt;, stopping script." After banking it waits up to 3 seconds for the heads to show up in your inventory instead of saying none were found.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/knife.png"/></span><strong>Bank's BankStander 2.1.2, Knife:</strong> with Knife and Chocolate bar as the items to combine, no chocolate dust was made. "Knife" was read as Iron knife, and the log said "Insufficient 863". A name that matches an item exactly now wins, so Knife is the Knife. A partial name like "Grimy guam" still works, more slowly, and the log suggests the full name "Grimy guam leaf" or the item ID.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.68/incomplete-stew.png"/></span><strong>Bank's BankStander 2.1.2, untradeable items:</strong> with Incomplete stew as one of the items, the plugin didn't recognise it and sat idle. Untradeable items now work by their full name, and deposits work for them too, so it no longer waits at the bank with a full inventory. Each item field's tooltip now reads "Item ID or the full in-game item name, e.g. Knife, Chocolate bar, Grimy guam leaf".</li>
+</ul>
+<h2 id="update">How to update</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.68/microbot-hub.png"/>Restart Microbot to get client 2.6.68. The plugin updates are on the Hub from today: plugins you already have update from their row in the Microbot Hub panel, and you can find [irk] Account Starter by searching for it there. Your settings stay as they are.</p>
+<p class="rn-credit">Game images © Jagex Ltd., via the <a href="https://oldschool.runescape.wiki" rel="noopener" target="_blank">Old School RuneScape Wiki</a>.</p>
+
+<nav class="rn-pager" aria-label="More releases">
+    <a class="rn-pager-prev" href="2.6.60.html"><small>Previous release</small><span>2.6.60</span></a>
+</nav>
+        </article>
+        </div>
+    </div>
+</main>
+
+<footer class="c-footer pt-5">
+    <div class="container">
+        <div class="row justify-content-center align-items-start g-4">
+            <div class="text-center" style="width:20rem">
+                <img src="../microbot/logo.png" class="c-footer--logo" loading="lazy" alt="footer">
+                <div class="c-content-divider mt-3 mb-3"></div>
+                <ul class="d-flex align-items-center justify-content-center gap-4 m-auto text-center">
+                    <li>
+                        <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 71 55"><title>logo
+                                discord</title>
+                                <g fill="none" class="nc-icon-wrapper">
+                                    <g clip-path="url(#clip0)">
+                                        <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                              fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clippath id="clip0">
+                                            <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                                        </clippath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/chsami/microbot/releases" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 16 16"><title>data
+                                download</title>
+                                <g fill="currentColor" class="nc-icon-wrapper">
+                                    <path d="M14,10a1,1,0,0,0-1,1v2H3V11a1,1,0,0,0-2,0v2a2,2,0,0,0,2,2H13a2,2,0,0,0,2-2V11A1,1,0,0,0,14,10Z"></path>
+                                    <path data-color="color-2"
+                                          d="M7.293,10.707a1,1,0,0,0,1.414,0l4-4a1,1,0,1,0-1.414-1.414L9,7.586V2A1,1,0,0,0,7,2V7.586L4.707,5.293A1,1,0,0,0,3.293,6.707Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="c-footer-cc py-2 mt-5">
+        <div class="container">
+            <p class="text-center c-text-faded mb-0">Microbot © 2026. All Rights Reserved. - <a href="../privacy.html"
+                                                                                                target="_blank">Privacy
+                Policy</a> -
+                <a href="../terms.html"
+                   target="_blank">Terms of service</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('.rn-article img, .rn-article video').forEach(function (m) {
+        function hide() {
+            var box = m.closest('.rn-gallery') && m.closest('.rn-gallery').children.length > 1 ? m : (m.closest('figure') || m);
+            box.style.display = 'none';
+        }
+        if (m.tagName === 'IMG' && m.complete && m.naturalWidth === 0 && m.getAttribute('src')) hide();
+        m.addEventListener('error', hide);
+    });
+</script>
+</body>
+</html>
