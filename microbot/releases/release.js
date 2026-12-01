@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('11/29/2026'), //MM/dd/YYYY
+        version: '2.6.68',
+        icon: 'images/releases/2.6.68/quest.png',
+        title: '2.6.68 Release - Quest Helper picks quests back up where you left off, Vorkath walks the acid properly, and a new account starter',
+        content: "Quest Helper no longer fetches items for quest steps you already finished when you resume a quest after a restart, the Agent Server lists nearby objects nearest first without errors, Hub fixes to 13 plugins including Vorkath, Auto Gauntlet, Guardians of the Rift, Auto Mining, Motherlode Mine, Herb runner and AI-Wintertodt, and the new [irk] Account Starter for fresh free-to-play accounts.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('11/20/2026'), //MM/dd/YYYY
         version: '2.6.60',
         icon: 'images/releases/2.6.60/walker.png',
