@@ -217,6 +217,7 @@
         } catch (e) {
             console.error('Error fetching plugins:', e);
             $('pluginsContainer').replaceChildren(MB.el('li', 'mb-empty', 'Could not load the plugin list. Please try again later.'));
+            $('pluginsContainer').setAttribute('aria-busy', 'false');
             $('pluginsCount').textContent = 'Plugins unavailable';
         }
     }
