@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('12/23/2026'), //MM/dd/YYYY
+        version: '2.6.79',
+        icon: 'images/releases/2.6.79/sailing.png',
+        title: "2.6.79 Release - Farm runs reach Anglers' Retreat, the Trailblazer pickaxe counts as mining, and fixes for 10 Hub plugins",
+        content: "The walker takes the rowboat between Corsair Cove and Anglers' Retreat, mining scripts stay on their vein with a Trailblazer Reloaded pickaxe, and Hub fixes to 10 plugins: Farm tree runner breaks one house tablet per trip and waits for compost, Vorkath restocks its bolts, plus Account Starter, Slayer, Gem Crab Killer, Tzhaar Venator, Mahogany Homes, Herb runner, [Dro] Elf Thieving and Demonic Gorillas.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('12/08/2026'), //MM/dd/YYYY
         version: '2.6.73',
         icon: 'images/releases/2.6.73/christmas-cracker.png',
